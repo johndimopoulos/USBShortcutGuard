@@ -10,6 +10,12 @@
   <sub>Windows 10 / 11 · 64-bit · Version 3.0</sub>
 </p>
 
+<p align="center">
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.0"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.0/USBShortcutGuard-Setup.exe?label=Installer%20downloads&amp;color=0078D4" alt="Installer downloads"></a>
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/stargazers"><img src="https://img.shields.io/github/stars/johndimopoulos/USBShortcutGuard?style=flat&amp;label=GitHub%20stars" alt="GitHub stars"></a>
+</p>
+
+
 
 # USBShortcutGuard — USB Shortcut Virus Removal for Windows
 
