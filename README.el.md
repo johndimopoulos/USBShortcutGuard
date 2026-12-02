@@ -10,6 +10,12 @@
   <sub>Windows 10 / 11 · 64-bit · Έκδοση 3.0</sub>
 </p>
 
+<p align="center">
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.0"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.0/USBShortcutGuard-Setup.exe?label=%CE%9B%CE%AE%CF%88%CE%B5%CE%B9%CF%82%20%CE%B5%CE%B3%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82&amp;color=0078D4" alt="Λήψεις εγκατάστασης"></a>
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/stargazers"><img src="https://img.shields.io/github/stars/johndimopoulos/USBShortcutGuard?style=flat&amp;label=%CE%91%CF%83%CF%84%CE%AD%CF%81%CE%B9%CE%B1%20GitHub" alt="Αστέρια GitHub"></a>
+</p>
+
+
 
 # USBShortcutGuard — Καθαρισμός USB από ιούς συντομεύσεων για Windows
 
