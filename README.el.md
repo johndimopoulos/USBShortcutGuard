@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.0/USBShortcutGuard-Setup.exe">
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.1/USBShortcutGuard-Setup.exe">
     <img src="https://img.shields.io/badge/%CE%9B%CE%AE%CF%88%CE%B7%20%CE%B3%CE%B9%CE%B1%20Windows-0078D4?style=for-the-badge" alt="Λήψη για Windows" height="40">
   </a>
   <br>
-  <sub>Windows 10 / 11 · 64-bit · Έκδοση 3.0</sub>
+  <sub>Windows 10 / 11 · 64-bit · Έκδοση 3.1</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.0"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.0/USBShortcutGuard-Setup.exe?label=%CE%9B%CE%AE%CF%88%CE%B5%CE%B9%CF%82%20%CE%B5%CE%B3%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82&amp;color=0078D4" alt="Λήψεις εγκατάστασης"></a>
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.1"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.1/USBShortcutGuard-Setup.exe?label=%CE%9B%CE%AE%CF%88%CE%B5%CE%B9%CF%82%20%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7%CF%82%203.1&amp;color=0078D4" alt="Λήψεις εγκατάστασης"></a>
   <a href="https://github.com/johndimopoulos/USBShortcutGuard/stargazers"><img src="https://img.shields.io/github/stars/johndimopoulos/USBShortcutGuard?style=flat&amp;label=%CE%91%CF%83%CF%84%CE%AD%CF%81%CE%B9%CE%B1%20GitHub" alt="Αστέρια GitHub"></a>
 </p>
 
@@ -21,18 +21,22 @@
 
 [English guide](README.md)
 
-Το USBShortcutGuard 3.0 βοηθά στον καθαρισμό μονάδων USB που έχουν προσβληθεί από ιούς συντομεύσεων σε **Windows 10 και Windows 11 (64-bit)**. Μεταφέρει σε καραντίνα αρχεία με ισχυρή υπογραφή ιού συντομεύσεων και επαναφέρει την ορατότητα των αντίστοιχων αρχικών αρχείων και φακέλων.
+Το USBShortcutGuard 3.1 βοηθά στον καθαρισμό μονάδων USB που έχουν προσβληθεί από ιούς συντομεύσεων σε **Windows 10 και Windows 11 (64-bit)**. Μεταφέρει σε καραντίνα αρχεία με ισχυρή υπογραφή ιού συντομεύσεων και επαναφέρει την ορατότητα των αντίστοιχων αρχικών αρχείων και φακέλων.
 
 Αν οι φάκελοι στο USB εμφανίζονται ως συντομεύσεις ή τα αρχεία σας έχουν κρυφτεί, το USBShortcutGuard ελέγχει για ενδείξεις αυτού του τύπου μόλυνσης.
 
 ## Λήψη του USBShortcutGuard
 
-[Λήψη USBShortcutGuard 3.0 για Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.0/USBShortcutGuard-Setup.exe) · [Σημειώσεις έκδοσης και άθροισμα ελέγχου SHA-256](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.0)
+[Λήψη USBShortcutGuard 3.1 για Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.1/USBShortcutGuard-Setup.exe) · [Σημειώσεις έκδοσης και άθροισμα ελέγχου SHA-256](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.1)
 
 1. Κατεβάστε τα **USBShortcutGuard-Setup.exe** και **SHA256SUMS.txt** από τη σελίδα της έκδοσης.
 2. Συγκρίνετε το SHA-256 του προγράμματος εγκατάστασης με το παρεχόμενο άθροισμα ελέγχου.
 3. Εκτελέστε το πρόγραμμα εγκατάστασης και εγκρίνετε το αίτημα διαχειριστή των Windows.
 4. Περιμένετε να ολοκληρωθεί ο έλεγχος πριν ανοίξετε ύποπτες συντομεύσεις.
+
+## Αλλαγές στην έκδοση 3.1
+
+Βελτιωμένη ανίχνευση συνδεδεμένων κακόβουλων αρχείων, επαλήθευση καραντίνας, έλεγχος επανεμφάνισης και διόρθωση της αρχικής παρακολούθησης USB. Χρησιμοποιούνται διορθωμένα στοιχεία .NET 8.0.34 και πέρασαν 43 δοκιμές με αδρανή δείγματα. Δεν πιστοποιείται ότι τα Windows είναι καθαρά και δεν αντικαθίσταται το antivirus.
 
 ## Δυνατότητες
 

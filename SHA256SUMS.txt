@@ -1,1 +1,1 @@
-8bb3bb3060f9be8d0fd4c375f0744ab3933360f213ebb667322d6fbf46c7bc91  USBShortcutGuard-Setup.exe
+fd2a1ad986fb1d3d373e73287c8c41c8bee5f480c7de564972e144ab85f04f87  USBShortcutGuard-Setup.exe
