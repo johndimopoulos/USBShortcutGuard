@@ -1,3 +1,22 @@
+# USBShortcutGuard 3.3
+
+- Independent targeted Windows cleanup for supported, hash-confirmed threats, even when Defender is inactive.
+- Verified non-executable quarantine copies and protected recovery evidence before directly linked service/task removal; rechecks and retry evidence for partial cleanup.
+- Consistent Greek/English messages for success, failure, limited inspection and cleanup completed without confirmed protection restart.
+- Logs quarantine cleanup outcomes and failed pause/resume attempts. UAC cancellation before the helper starts remains outside the helper log scope.
+- Common cleanup notification mapping for tray and Start menu.
+- Protects recovery evidence against concurrent quarantine deletion and installer maintenance.
+- Validation: 162 inert regression checks and 5 mocked Defender scenarios. All six components compiled; Windows helpers use Native AOT where applicable.
+- Windows 10/11 x64, English/Greek, .NET 8.0.34.
+
+[Download version 3.3 and its checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.3).
+
+Unknown samples and unsupported persistence are retained for review. This is not a complete antivirus or a guarantee of a clean system. Live cleanup on an infected system has not yet been validated. Follow the log and your active antivirus for remaining issues or restart requirements.
+
+Choose Reinstall / update to preserve logs and quarantine. Complete reinstall and uninstall delete them.
+
+---
+
 # USBShortcutGuard 3.2
 
 - Extended static detection of linked PrintMiner USB payload chains.
