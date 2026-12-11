@@ -1,3 +1,17 @@
+# USBShortcutGuard 3.5
+
+- Custom application icons for pause, resume and log/quarantine cleanup notifications.
+- Full Greek/English warning pop-up with incomplete.ico when antivirus blocks a USB script. The message advises a full scan with the device's security software before opening files or folders.
+- Includes 3.4 antivirus-assisted containment and inspection diagnostics corrections. Matching original data is preserved; blocked payloads remain pending with antivirus. No protection bypass or unsupported full-cleanup claim.
+- All six components rebuilt as version 3.5 using .NET 8.0.34.
+- Validation: 204 inert regression checks plus notification runtime, bilingual wrapping and six icon-asset checks. Live infected-USB cleanup remains to be verified.
+
+[Download version 3.5 and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.5).
+
+Choose Reinstall / update to preserve logs and quarantine. Complete reinstall and uninstall delete them. The installer remains unsigned and may trigger SmartScreen reputation warnings. This targeted utility does not replace antivirus or certify a clean system.
+
+---
+
 # USBShortcutGuard 3.4 — pre-release for testing
 
 - Current-scan antivirus rejection of a USB script can establish evidence for verified containment of directly linked shortcuts.

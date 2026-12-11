@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.3/USBShortcutGuard-Setup.exe">
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.5/USBShortcutGuard-Setup.exe">
     <img src="https://img.shields.io/badge/%CE%9B%CE%AE%CF%88%CE%B7%20%CE%B3%CE%B9%CE%B1%20Windows-0078D4?style=for-the-badge" alt="Λήψη για Windows" height="40">
   </a>
   <br>
-  <sub>Windows 10 / 11 · 64-bit · Έκδοση 3.3</sub>
+  <sub>Windows 10 / 11 · 64-bit · Έκδοση 3.5</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.3"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.3/USBShortcutGuard-Setup.exe?label=%CE%9B%CE%AE%CF%88%CE%B5%CE%B9%CF%82%20%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7%CF%82%203.3&amp;color=0078D4" alt="Λήψεις εγκατάστασης"></a>
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.5"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.5/USBShortcutGuard-Setup.exe?label=%CE%9B%CE%AE%CF%88%CE%B5%CE%B9%CF%82%20%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7%CF%82%203.5&amp;color=0078D4" alt="Λήψεις εγκατάστασης"></a>
   <a href="https://github.com/johndimopoulos/USBShortcutGuard/stargazers"><img src="https://img.shields.io/github/stars/johndimopoulos/USBShortcutGuard?style=flat&amp;label=%CE%91%CF%83%CF%84%CE%AD%CF%81%CE%B9%CE%B1%20GitHub" alt="Αστέρια GitHub"></a>
 </p>
 
@@ -21,30 +21,22 @@
 
 [English guide](README.md)
 
-Το USBShortcutGuard 3.3 βοηθά στον καθαρισμό μονάδων USB που έχουν προσβληθεί από ιούς συντομεύσεων σε **Windows 10 και Windows 11 (64-bit)**. Μεταφέρει σε καραντίνα αρχεία με ισχυρή υπογραφή ιού συντομεύσεων και επαναφέρει την ορατότητα των αντίστοιχων αρχικών αρχείων και φακέλων.
+Το USBShortcutGuard 3.5 βοηθά στον καθαρισμό μονάδων USB που έχουν προσβληθεί από ιούς συντομεύσεων σε **Windows 10 και Windows 11 (64-bit)**. Μεταφέρει σε καραντίνα αρχεία με ισχυρή υπογραφή ιού συντομεύσεων και επαναφέρει την ορατότητα των αντίστοιχων αρχικών αρχείων και φακέλων.
 
 Αν οι φάκελοι στο USB εμφανίζονται ως συντομεύσεις ή τα αρχεία σας έχουν κρυφτεί, το USBShortcutGuard ελέγχει για ενδείξεις αυτού του τύπου μόλυνσης.
 
-## Δοκιμαστική έκδοση 3.4 (pre-release)
-
-[Λήψη δοκιμαστικού installer 3.4](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.4/USBShortcutGuard-Setup.exe) · [Σημειώσεις δοκιμαστικής έκδοσης και SHA-256](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.4)
-
-Περιλαμβάνει την απομόνωση συντομεύσεων που συνδέονται με script το οποίο απέρριψε το antivirus κατά τον τρέχοντα έλεγχο, διατήρηση αρχικών δεδομένων, διάκριση ελλιπούς ελέγχου από ευρήματα και συντομότερο μήνυμα εγκατάστασης. Η συντόμευση επαληθεύεται πριν απομονωθεί. Μπλοκαρισμένο script παραμένει ως εκκρεμότητα και ορφανή συντόμευση χωρίς πρόσφατα στοιχεία παραμένει για έλεγχο. Δεν αναφέρεται πλήρης καθαρισμός σε αυτές τις περιπτώσεις.
-
-Πέρασαν 204 δοκιμές με αδρανή δείγματα. Εκκρεμεί επαλήθευση σε πραγματικά μολυσμένο USB. Επίλεξε **Επανεγκατάσταση / ενημέρωση** για διατήρηση συμβάντων και καραντίνας και έλεγξε το SHA-256 της έκδοσης **3.4**. Ο installer παραμένει χωρίς ψηφιακή υπογραφή, οπότε ενδέχεται να εμφανιστεί προειδοποίηση SmartScreen.
-
 ## Λήψη του USBShortcutGuard
 
-[Λήψη USBShortcutGuard 3.3 για Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.3/USBShortcutGuard-Setup.exe) · [Σημειώσεις έκδοσης και άθροισμα ελέγχου SHA-256](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.3)
+[Λήψη USBShortcutGuard 3.5 για Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.5/USBShortcutGuard-Setup.exe) · [Σημειώσεις έκδοσης και άθροισμα ελέγχου SHA-256](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.5)
 
 1. Κατεβάστε τα **USBShortcutGuard-Setup.exe** και **SHA256SUMS.txt** από τη σελίδα της έκδοσης.
 2. Συγκρίνετε το SHA-256 του προγράμματος εγκατάστασης με το παρεχόμενο άθροισμα ελέγχου.
 3. Εκτελέστε το πρόγραμμα εγκατάστασης και εγκρίνετε το αίτημα διαχειριστή των Windows.
 4. Περιμένετε να ολοκληρωθεί ο έλεγχος πριν ανοίξετε ύποπτες συντομεύσεις.
 
-## Αλλαγές στην έκδοση 3.3
+## Αλλαγές στην έκδοση 3.5
 
-Ανεξάρτητος στοχευμένος καθαρισμός Windows για υποστηριζόμενες απειλές με επιβεβαιωμένο αποτύπωμα, ακόμη και χωρίς ενεργό Defender. Διατηρούνται επαληθευμένα αντίγραφα και στοιχεία επανάληψης, αφαιρούνται άμεσα συνδεδεμένες καταχωρίσεις εκκίνησης και ακολουθεί επανέλεγχος. Τα ελληνικά και αγγλικά μηνύματα διακρίνουν επιτυχία, αποτυχία και μερική ολοκλήρωση. Καταγράφονται ο καθαρισμός καραντίνας και οι αποτυχημένες προσπάθειες παύσης/συνέχισης. Πέρασαν 162 δοκιμές με αδρανή δείγματα και 5 σενάρια προσομοίωσης Defender· δεν έχει ακόμη επαληθευτεί καθαρισμός πραγματικά μολυσμένου συστήματος.
+Δικά μας εικονίδια στις ειδοποιήσεις παύσης, συνέχισης και καθαρισμού. Για scripts USB που μπλοκάρονται από το antivirus εμφανίζεται πλήρης προειδοποίηση σε pop-up, στα Ελληνικά ή Αγγλικά, με incomplete.ico. Περιλαμβάνει τις διορθώσεις απομόνωσης συντομεύσεων και διαγνωστικών της 3.4. Τα αρχικά δεδομένα διατηρούνται· μπλοκαρισμένα payloads παραμένουν υπό χειρισμό του antivirus και δεν δηλώνεται πλήρης καθαρισμός. Πέρασαν 204 δοκιμές με αδρανή δείγματα και έλεγχοι του μηχανισμού ειδοποιήσεων/διάταξης. Εκκρεμεί επαλήθευση σε πραγματικά μολυσμένο USB.
 
 ## Δυνατότητες
 
