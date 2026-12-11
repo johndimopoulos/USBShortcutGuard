@@ -1,10 +1,10 @@
-# USBShortcutGuard 3.7
+# USBShortcutGuard 3.8
 
-- Normal Windows/protection startup starts USB monitoring only; removes the automatic background Windows/Defender preliminary scan.
-- Preliminary Windows inspection remains installer-triggered during installation/reinstallation.
-- During USB monitoring, a confirmed current-scan malicious chain may trigger a targeted check of only its linked Windows destinations. No general preliminary scan is launched by this path.
-- Retains linked-chain detection, verified Windows copy quarantine/deletion, original-data preservation, same-USB orphan shortcut cleanup, custom icons and compact bilingual warnings.
-- All six components rebuilt as 3.7 on .NET 8.0.34. Validation: 238 inert regression checks plus notification runtime/layout/icon checks. Live infected-system cleanup remains to be verified.
+- Preliminary-result windows are owned by the installer, centered above it, and require acknowledgement before setup continues. The installer is temporarily disabled while a result is open; results are not permanently topmost.
+- Human event messages use the installed Greek/English log language. Localized headings, outcomes, counters and error categories replace raw remediation JSON/enum dumps; paths, hashes and error codes are preserved. Existing log history is retained.
+- Large candidate-file hashing is streamed with bounded memory, total-byte and time limits. Addresses the reported MRT.exe size issue without exempting it by name or assuming it is safe. Quarantine/receipt size restrictions remain unchanged; genuine inspection failures still prevent a false normal result.
+- Retains USB-only monitoring at normal startup, installer-triggered preliminary inspection and current confirmed-chain-derived Windows destination checks.
+- All six components rebuilt as 3.8 on .NET 8.0.34. Validation: 254 inert regression checks, 5 mocked Defender scenarios and notification runtime/layout checks. Foreground appearance on the reported PC and live infected-system cleanup remain to be verified.
 
 [Download the current installer and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/latest).
 
