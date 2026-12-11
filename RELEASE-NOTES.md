@@ -1,10 +1,10 @@
-# USBShortcutGuard 3.8
+# USBShortcutGuard 3.9
 
-- Preliminary-result windows are owned by the installer, centered above it, and require acknowledgement before setup continues. The installer is temporarily disabled while a result is open; results are not permanently topmost.
-- Human event messages use the installed Greek/English log language. Localized headings, outcomes, counters and error categories replace raw remediation JSON/enum dumps; paths, hashes and error codes are preserved. Existing log history is retained.
-- Large candidate-file hashing is streamed with bounded memory, total-byte and time limits. Addresses the reported MRT.exe size issue without exempting it by name or assuming it is safe. Quarantine/receipt size restrictions remain unchanged; genuine inspection failures still prevent a false normal result.
-- Retains USB-only monitoring at normal startup, installer-triggered preliminary inspection and current confirmed-chain-derived Windows destination checks.
-- All six components rebuilt as 3.8 on .NET 8.0.34. Validation: 254 inert regression checks, 5 mocked Defender scenarios and notification runtime/layout checks. Foreground appearance on the reported PC and live infected-system cleanup remain to be verified.
+- Revised the 66 approved Greek/English message templates: shorter results, clear next steps and distinct success, limited, failed and restart-required outcomes.
+- Preserves actual counts, paths, SHA-256 hashes, error causes and outcome-dependent warnings in event logs. Localized Defender summaries survive the log formatting pass without losing their state or counters.
+- Incorporates the user-edited, shortened Greek ReadMe and matching English content.
+- Retains foreground installer results, USB monitoring only at Windows startup, installer-triggered preliminary inspection and confirmed-chain-derived Windows destination checks. Detection and cleanup authorization conditions are unchanged.
+- All six components rebuilt as 3.9 on .NET 8.0.34. Validation: 256 inert regression checks, 5 mocked Defender scenarios and 4 notification runtime/layout/icon checks passed. No live infected USB or actual Defender remediation was run during these checks.
 
 [Download the current installer and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/latest).
 
