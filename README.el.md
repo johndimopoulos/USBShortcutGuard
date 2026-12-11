@@ -25,6 +25,14 @@
 
 Αν οι φάκελοι στο USB εμφανίζονται ως συντομεύσεις ή τα αρχεία σας έχουν κρυφτεί, το USBShortcutGuard ελέγχει για ενδείξεις αυτού του τύπου μόλυνσης.
 
+## Δοκιμαστική έκδοση 3.4 (pre-release)
+
+[Λήψη δοκιμαστικού installer 3.4](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.4/USBShortcutGuard-Setup.exe) · [Σημειώσεις δοκιμαστικής έκδοσης και SHA-256](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.4)
+
+Περιλαμβάνει την απομόνωση συντομεύσεων που συνδέονται με script το οποίο απέρριψε το antivirus κατά τον τρέχοντα έλεγχο, διατήρηση αρχικών δεδομένων, διάκριση ελλιπούς ελέγχου από ευρήματα και συντομότερο μήνυμα εγκατάστασης. Η συντόμευση επαληθεύεται πριν απομονωθεί. Μπλοκαρισμένο script παραμένει ως εκκρεμότητα και ορφανή συντόμευση χωρίς πρόσφατα στοιχεία παραμένει για έλεγχο. Δεν αναφέρεται πλήρης καθαρισμός σε αυτές τις περιπτώσεις.
+
+Πέρασαν 204 δοκιμές με αδρανή δείγματα. Εκκρεμεί επαλήθευση σε πραγματικά μολυσμένο USB. Επίλεξε **Επανεγκατάσταση / ενημέρωση** για διατήρηση συμβάντων και καραντίνας και έλεγξε το SHA-256 της έκδοσης **3.4**. Ο installer παραμένει χωρίς ψηφιακή υπογραφή, οπότε ενδέχεται να εμφανιστεί προειδοποίηση SmartScreen.
+
 ## Λήψη του USBShortcutGuard
 
 [Λήψη USBShortcutGuard 3.3 για Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.3/USBShortcutGuard-Setup.exe) · [Σημειώσεις έκδοσης και άθροισμα ελέγχου SHA-256](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.3)

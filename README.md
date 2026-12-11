@@ -25,6 +25,14 @@ USBShortcutGuard 3.3 helps clean USB flash drives affected by shortcut viruses o
 
 If your USB folders appear as shortcuts or your files have become hidden, USBShortcutGuard checks for the patterns associated with this type of infection.
 
+## Test version 3.4 (pre-release)
+
+[Download the 3.4 test installer](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.4/USBShortcutGuard-Setup.exe) · [Test release notes and checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.4)
+
+This test build includes the latest USB antivirus-assisted launcher containment, original-data preservation, incomplete-inspection diagnostics and shorter installer status messages. When antivirus rejects a script during the current scan, only a directly linked, byte-verified shortcut is eligible for containment. A blocked payload remains pending; an orphan shortcut without current evidence is retained for review. The log does not report complete cleanup in these cases.
+
+204 inert regression checks passed. Live infected-USB cleanup is still awaiting validation. Choose **Reinstall / update** to preserve logs and quarantine. Verify the checksum attached to the **3.4** release. The installer remains unsigned, so SmartScreen may show an unrecognized-app warning.
+
 ## Download USBShortcutGuard
 
 [Download USBShortcutGuard 3.3 for Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.3/USBShortcutGuard-Setup.exe) · [Release notes and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.3)

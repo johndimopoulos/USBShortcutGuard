@@ -1,3 +1,20 @@
+# USBShortcutGuard 3.4 — pre-release for testing
+
+- Current-scan antivirus rejection of a USB script can establish evidence for verified containment of directly linked shortcuts.
+- Matching originals regain visibility without content changes; unrelated files/links and attributes are preserved.
+- Unreadable payloads remain pending with antivirus. No bypass or unverified full-cleanup claim is made. Pre-existing orphan links without current evidence remain for review.
+- Ordinary Windows service definitions are not recursively read before hash confirmation, avoiding irrelevant protected-service access failures.
+- Incomplete inspection is distinguished from unresolved threat findings. I/O diagnostics include detailed causes; the old MRT.exe exception's exact cause is not yet established.
+- Shorter Greek/English installer status text and accurate USB interference/review notifications.
+- Validation: 204 inert regression checks. All six components rebuilt. No real malware or physical infected USB was used during development.
+- Windows 10/11 x64, English/Greek, .NET 8.0.34.
+
+[Download the 3.4 test installer and checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.4).
+
+Choose Reinstall / update to preserve logs and quarantine. Complete reinstall and uninstall delete them. The installer is unsigned and may trigger SmartScreen reputation warnings. This targeted utility does not replace antivirus or certify a clean system.
+
+---
+
 # USBShortcutGuard 3.3
 
 - Independent targeted Windows cleanup for supported, hash-confirmed threats, even when Defender is inactive.
