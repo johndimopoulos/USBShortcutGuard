@@ -1,12 +1,11 @@
-# USBShortcutGuard 3.6
+# USBShortcutGuard 3.7
 
-- Resolves the observed parent-variable VBS → BAT/CMD → DLL chain and renamed DAT/BIN payloads using bounded static inspection.
-- Checks confirmed chain-derived Windows System32/SysWOW64 destinations after USB payload quarantine. Requires identical SHA-256 and verified preserved evidence; protected, signed, locked, unrelated or unverifiable targets remain pending.
-- Quarantines confirmed Windows copies; verified permanent deletion is a fallback if quarantine fails. No force-unlocking, antivirus bypass or arbitrary pathname-based deletion.
-- Permanently deletes verified dead same-USB root shortcuts and restores matching original visibility without changing content or read-only attributes.
-- Shorter Greek/English review and incomplete-scan notifications; retains custom icons and the full blocked-script warning pop-up.
-- All six components rebuilt as 3.6 on .NET 8.0.34. Validation: 238 inert regression checks plus notification runtime/layout/icon checks. Live infected-system cleanup remains to be verified.
+- Normal Windows/protection startup starts USB monitoring only; removes the automatic background Windows/Defender preliminary scan.
+- Preliminary Windows inspection remains installer-triggered during installation/reinstallation.
+- During USB monitoring, a confirmed current-scan malicious chain may trigger a targeted check of only its linked Windows destinations. No general preliminary scan is launched by this path.
+- Retains linked-chain detection, verified Windows copy quarantine/deletion, original-data preservation, same-USB orphan shortcut cleanup, custom icons and compact bilingual warnings.
+- All six components rebuilt as 3.7 on .NET 8.0.34. Validation: 238 inert regression checks plus notification runtime/layout/icon checks. Live infected-system cleanup remains to be verified.
 
-[Download version 3.6 and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.6).
+[Download the current installer and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/latest).
 
 Choose Reinstall / update to preserve logs and quarantine. Complete reinstall and uninstall delete them. The installer remains unsigned and may trigger SmartScreen reputation warnings. This targeted utility does not replace antivirus or certify a clean system.
