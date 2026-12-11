@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.5/USBShortcutGuard-Setup.exe">
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.6/USBShortcutGuard-Setup.exe">
     <img src="https://img.shields.io/badge/Download%20for%20Windows-0078D4?style=for-the-badge" alt="Download for Windows" height="40">
   </a>
   <br>
-  <sub>Windows 10 / 11 · 64-bit · Version 3.5</sub>
+  <sub>Windows 10 / 11 · 64-bit · Version 3.6</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.5"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.5/USBShortcutGuard-Setup.exe?label=3.5%20installer%20downloads&amp;color=0078D4" alt="Installer downloads"></a>
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.6"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.6/USBShortcutGuard-Setup.exe?displayAssetName=false&amp;label=&amp;color=0078D4" alt="Installer downloads"></a>
   <a href="https://github.com/johndimopoulos/USBShortcutGuard/stargazers"><img src="https://img.shields.io/github/stars/johndimopoulos/USBShortcutGuard?style=flat&amp;label=GitHub%20stars" alt="GitHub stars"></a>
 </p>
 
@@ -21,22 +21,22 @@
 
 [Ελληνικά — Οδηγός στα Ελληνικά](README.el.md)
 
-USBShortcutGuard 3.5 helps clean USB flash drives affected by shortcut viruses on **Windows 10 and Windows 11 (64-bit)**. It quarantines files matching strong shortcut-virus signatures and restores the visibility of affected original files and folders.
+USBShortcutGuard 3.6 helps clean USB flash drives affected by shortcut viruses on **Windows 10 and Windows 11 (64-bit)**. It quarantines files matching strong shortcut-virus signatures and restores the visibility of affected original files and folders.
 
 If your USB folders appear as shortcuts or your files have become hidden, USBShortcutGuard checks for the patterns associated with this type of infection.
 
 ## Download USBShortcutGuard
 
-[Download USBShortcutGuard 3.5 for Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.5/USBShortcutGuard-Setup.exe) · [Release notes and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.5)
+[Download USBShortcutGuard 3.6 for Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.6/USBShortcutGuard-Setup.exe) · [Release notes and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.6)
 
 1. Download **USBShortcutGuard-Setup.exe** and **SHA256SUMS.txt** from the release.
 2. Compare the installer's SHA-256 hash with the checksum provided.
 3. Run the installer and approve the Windows administrator prompt.
 4. Allow the USB check to finish before opening suspicious shortcuts.
 
-## What changed in 3.5
+## What changed in 3.6
 
-Custom application icons for pause, resume and cleanup notifications. Antivirus-blocked USB scripts show a full Greek/English warning pop-up with incomplete.ico. Includes the 3.4 antivirus-assisted containment and diagnostics fixes. Original data is preserved; blocked payloads remain pending with antivirus and full cleanup is not claimed. Validated with 204 inert regression checks and notification runtime/layout checks; live infected-USB cleanup remains to be verified.
+Detects linked VBS → BAT/CMD → DLL chains with renamed DAT/BIN payloads, including the observed parent-folder variable construction. After USB quarantine, checks linked Windows System32/SysWOW64 destinations and quarantines exact payload-hash matches; verified permanent deletion is a fallback when quarantine fails. Locked, protected, signed or unverifiable files remain pending. Removes verified dead same-USB root shortcuts and restores matching original visibility. USB warnings are shorter to avoid truncation. Validated with 238 inert regression checks and notification runtime/layout checks; live infected-system cleanup remains to be verified.
 
 ## Features
 
