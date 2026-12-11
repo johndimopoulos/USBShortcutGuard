@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.6"><img src="https://img.shields.io/github/downloads/johndimopoulos/USBShortcutGuard/v3.6/USBShortcutGuard-Setup.exe?displayAssetName=false&amp;label=&amp;color=0078D4" alt="Installer downloads"></a>
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/latest"><img src="downloads.svg" alt="Downloads — all versions"></a>
   <a href="https://github.com/johndimopoulos/USBShortcutGuard/stargazers"><img src="https://img.shields.io/github/stars/johndimopoulos/USBShortcutGuard?style=flat&amp;label=GitHub%20stars" alt="GitHub stars"></a>
 </p>
 

@@ -1,0 +1,36 @@
+name: Maintain current release and total downloads
+on:
+  push:
+    paths:
+      - '.github/workflows/release-maintenance.yml'
+      - 'scripts/release_maintenance.py'
+  release:
+    types: [published]
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release-maintenance
+  cancel-in-progress: false
+jobs:
+  maintain:
+    if: github.repository == 'johndimopoulos/USBShortcutGuard'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Archive superseded installers and collect all-version download totals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/release_maintenance.py
+      - name: Update public aggregate badge
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads.svg downloads.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update aggregate installer downloads"
+            git push
+          fi
