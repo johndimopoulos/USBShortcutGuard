@@ -1,5 +1,7 @@
 # USBShortcutGuard 3.9
 
+- Installer refreshed without changing version: new event entries use local `yyyy-MM-dd HH:mm:ss` timestamps without the timezone suffix. Existing log history is retained. 258 inert regression checks passed, including both real log writers.
+
 - Revised the 66 approved Greek/English message templates: shorter results, clear next steps and distinct success, limited, failed and restart-required outcomes.
 - Preserves actual counts, paths, SHA-256 hashes, error causes and outcome-dependent warnings in event logs. Localized Defender summaries survive the log formatting pass without losing their state or counters.
 - Incorporates the user-edited, shortened Greek ReadMe and matching English content.
