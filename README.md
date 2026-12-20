@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.9/USBShortcutGuard-Setup.exe">
+  <a href="https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v4.0/USBShortcutGuard-Setup.exe">
     <img src="https://img.shields.io/badge/Download%20for%20Windows-0078D4?style=for-the-badge" alt="Download for Windows" height="40">
   </a>
   <br>
-  <sub>Windows 10 / 11 · 64-bit · Version 3.9</sub>
+  <sub>Windows 10 / 11 · 64-bit · Version 4.0</sub>
 </p>
 
 <p align="center">
@@ -21,22 +21,22 @@
 
 [Ελληνικά — Οδηγός στα Ελληνικά](README.el.md)
 
-USBShortcutGuard 3.9 helps clean USB flash drives affected by shortcut viruses on **Windows 10 and Windows 11 (64-bit)**. It quarantines files matching strong shortcut-virus signatures and restores the visibility of affected original files and folders.
+USBShortcutGuard 4.0 helps clean USB flash drives affected by shortcut viruses on **Windows 10 and Windows 11 (64-bit)**. It quarantines files matching strong shortcut-virus signatures and restores the visibility of affected original files and folders.
 
 If your USB folders appear as shortcuts or your files have become hidden, USBShortcutGuard checks for the patterns associated with this type of infection.
 
 ## Download USBShortcutGuard
 
-[Download USBShortcutGuard 3.9 for Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v3.9/USBShortcutGuard-Setup.exe) · [Release notes and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v3.9)
+[Download USBShortcutGuard 4.0 for Windows](https://github.com/johndimopoulos/USBShortcutGuard/releases/download/v4.0/USBShortcutGuard-Setup.exe) · [Release notes and SHA-256 checksum](https://github.com/johndimopoulos/USBShortcutGuard/releases/tag/v4.0)
 
 1. Download **USBShortcutGuard-Setup.exe** and **SHA256SUMS.txt** from the release.
 2. Compare the installer's SHA-256 hash with the checksum provided.
 3. Run the installer and approve the Windows administrator prompt.
 4. Allow the USB check to finish before opening suspicious shortcuts.
 
-## What changed in 3.9
+## What changed in 4.0
 
-The 66 approved Greek/English message templates have been revised for clearer, shorter results and actionable warnings. Preliminary inspection outcomes, USB cleanup, protection controls, installer recovery, quarantine actions and progress messages retain their actual success, partial or failed states. Event logs retain counts, paths, hashes and error details. The shortened English ReadMe now mirrors the user-edited Greek version. Retains USB monitoring only at normal Windows startup, installer-triggered preliminary inspection and confirmed USB chain-derived Windows destination checks. Validation: 256 inert regression checks, 5 mocked Defender scenarios and notification runtime/layout/icon checks passed. Live infected-system cleanup remains to be verified.
+The installer now explains that the optional preliminary inspection may take 5–10 minutes or longer. Choose Next or Skip inspection, including while the inspection is running. Skipping finishes any current confirmed-file quarantine operation safely, displays a warning and records the outcome. A Defender scan already started may continue in the background. Normal Windows startup only starts USB monitoring. Event timestamps omit the timezone suffix. Validation: 279 inert regression checks passed; no live infected-system cleanup was performed.
 
 ## Features
 
